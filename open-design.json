@@ -1,0 +1,29 @@
+{
+  "$schema": "https://open-design.ai/schemas/plugin.v1.json",
+  "specVersion": "1.0.0",
+  "name": "247ai-design-system-workspace-mq85c2o4",
+  "title": "247AI Design System Workspace",
+  "version": "0.1.0",
+  "description": "This workspace packages the captured 247AI brand evidence into a reusable Open Design design system for future landing pages, product surfaces, audits, and operational UI concepts. The package is grounded in the uploaded",
+  "od": {
+    "kind": "skill",
+    "taskKind": "new-generation",
+    "context": {
+      "skills": [
+        {
+          "path": "./SKILL.md"
+        }
+      ]
+    },
+    "capabilities": [
+      "prompt:inject"
+    ]
+  },
+  "plugin": {
+    "repo": "https://github.com/Beatwrecka/247ai-design-system-workspace-mq85c2o4"
+  },
+  "homepage": "https://github.com/Beatwrecka/247ai-design-system-workspace-mq85c2o4",
+  "author": {
+    "url": "https://github.com/Beatwrecka"
+  }
+}

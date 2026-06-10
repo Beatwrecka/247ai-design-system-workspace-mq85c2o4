@@ -1,0 +1,47 @@
+{
+  "candidateId": "a15a3071-b933-4bff-bc45-477622af6d16",
+  "projectId": "ds-brand-md-247ai-design-system",
+  "runId": "c38a8634-d5dc-4f1e-90a7-30fe0d5d8596",
+  "conversationId": "45ebedcb-19f6-449a-ada2-9e54c0199bcd",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md, ui_kits/app/README.md, context/source-context.md, ROADMAP.md after a successful run.",
+    "detectedAt": 1780607300494
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 7395,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 3829,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 1557,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 9055,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ROADMAP.md",
+      "label": "ROADMAP.md",
+      "size": 1647,
+      "copied": true
+    }
+  ]
+}
